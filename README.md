@@ -1,7 +1,10 @@
 ![Moleculer logo](http://moleculer.services/images/banner.png)
 
 # Request-For-Comments
-RFCs are in the [Issues](https://github.com/moleculerjs/rfcs/issues)
+RFC discussions happen in [Issues](https://github.com/moleculerjs/rfcs/issues).
+
+## Draft RFC documents
+- [RFC 0003: Testing Helpers for Moleculer](./rfcs/0003-testing-helpers.md) (maps to [issue #3](https://github.com/moleculerjs/rfcs/issues/3))
 
 # Contact
 Copyright (c) 2016-2019 MoleculerJS
